@@ -1,0 +1,1 @@
+Die Engine arbeitet intern mit Commands. Alle konkreten Commands wie z.B "PlayCommand", "MoveCommand", "SelectCommand" erben von BaseCommand. BaseCommand implementiert ICommand um Redundanz im Code zu vermeiden.
