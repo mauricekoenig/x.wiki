@@ -1,0 +1,1 @@
+Die Bibliothek enthält einen Parser, der in der Lage ist, Karten und deren Effekte aus einer domainspezifischen Sprache zu erstellen.
