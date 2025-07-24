@@ -1,3 +1,4 @@
+# IEffect
 # IEffectComponent
 # EffectTrigger
 # IEffectCondition
