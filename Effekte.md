@@ -3,4 +3,6 @@
 # EffectTrigger
 # IEffectCondition
 # IEffectAction
+# BaseEffectAction
+# TargetingEffectAction
 # ITargetCondition
