@@ -6,4 +6,4 @@ Die Engine exposed lediglich zwei Einstiegspunkte für einen Konsumenten:
 2) TryProvideTarget (ITargetable, IPlayer)
 
 TryExecute-Methode verlangt ein ICommand und das IPlayer Objekt von demjenigen, der das Command ausführen möchte.
-TryProvideTarget bietet die Möglichkeit Targets für Effekte auszuwählen, die es benötigen.
+TryProvideTarget bietet die Möglichkeit Targets für Effekte auszuwählen, die es benötigen. Wenn sich die Engine nicht im Targeting-Modus befindet, wird diese Methode immer ein GameActionResult 'NotInTargetingMode' zurückgeben.
