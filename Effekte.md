@@ -6,4 +6,3 @@
 # BaseEffectAction
 # TargetingEffectAction
 # ITargetCondition
-# BaseTargetCondition
