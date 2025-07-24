@@ -17,4 +17,6 @@ namespace tcg
 }
 ```
 
-Jede Karte verfügt über eine individuelle **InstanceId** - die Engine nutzt diese Id, um Karten auf Equality zu prüfen. Die reguläre **Id* ist der Identifier aus der Datenbank. Dadurch besteht die Möglichkeit Karten schnell über eine Id zu suchen, oder ähnliches.
+Jede Karte verfügt über eine individuelle **InstanceId** - die Engine nutzt diese Id, um Karten auf Equality zu prüfen. Ansonsten ist das Interface ziemlich selbsterklärend.
+
+Für genauere Information zu 'IEffect' bitte auf der zugehörigen Page schauen.
